@@ -18,7 +18,7 @@ PyDECE is a python tool for modeling dense PDCs generated either by column colla
 
 `--config`
 
-Name of the config file (not absolute path) containing values for all the model variables. See config.ini for template. The config file must be stored in the same directory as the python script. The config file name is used as the name of the output parent directory under which all the model generated output files are stored.
+Name of the config file (not absolute path) containing values for all the model variables. See [PDCevent.ini](https://github.com/iganache/PyDeCe/blob/main/PDCevent.ini) for template. The config file must be stored in the same directory as the python script. The config file name is used as the name of the output parent directory under which all the model generated output files are stored.
 
 
 `--type`
