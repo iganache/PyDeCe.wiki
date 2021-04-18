@@ -8,11 +8,11 @@ PyDECE is a python tool for modeling dense PDCs generated either by column colla
 
 **Collapse initiation**
 
-`python pydece2D.py --config eg_config.ini --type collapse --ht 1000 --pfp 0.90`
+`python pydece2D.py --config PDCevent.ini --type collapse --ht 1000 --pfp 0.90`
 
 **Fountain initiation**
 
-`python pydece2D.py --config eg_config.ini --type fountain --ht 50 --influx 100 --pfp 0.90`
+`python pydece2D.py --config PDCevent.ini --type fountain --ht 50 --influx 100 --pfp 0.90`
 
 ### Arguments
 
